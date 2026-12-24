@@ -156,7 +156,7 @@ To run and check the program, see "How to reproduce".
 
 ## Published vs generated values
 
-The first and last generated cells of each table, the screen's block and two other examples, taken from `compare.csv`. Generated values are rounded to 6 decimals, as printed.
+The first and last generated cells of each table, the screen's block and two other examples, taken from `compare.csv`. Generated values are rounded to 6 decimals, as stored in the cells.
 
 <table>
 <tr><th rowspan="2">Table</th><th rowspan="2">Row</th><th rowspan="2">Cultivar</th><th rowspan="2">S1/S2 cell</th><th rowspan="2">Cells</th><th colspan="2">N1</th><th colspan="2">N2</th><th colspan="2">N3</th><th colspan="2">N4</th><th colspan="2">N5</th></tr>

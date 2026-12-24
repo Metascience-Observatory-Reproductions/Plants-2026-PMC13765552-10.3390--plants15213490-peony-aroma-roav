@@ -9,7 +9,7 @@ per cell:
   "<0.100"            five uniform draws on [0, 0.099)
   a plain number      the number five times (ROAV 100; "Types" counts), no draws
   anything else       "-" five times ("-", "--", "<0.100±0.027"), no draws
-A generated value counts as reproduced when, rounded to 6 decimals as printed, it equals the
+A generated value counts as reproduced when, rounded to 6 decimals as stored, it equals the
 published value rounded to 6 decimals (three cells are stored in the .xlsx with 17 significant
 digits, e.g. 0.19975300000000001, one unit in the last place away from 0.199753). Writes compare.csv; exits 1 on any mismatch.
 """

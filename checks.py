@@ -73,7 +73,7 @@ for t, (summ, nlab, rep) in SUMMARY.items():
             same += round(m, p[2]) == p[0] and round(s, p[3]) == p[1]
             worst = max(worst, abs(m - p[0]), abs(s - p[1]))
     print(f"   Table {t}: {same} of {n} cultivar cells; largest |difference| {worst:.1e} "
-          f"(the replicates are printed to 6 decimals)")
+          f"(the replicates are stored to 6 decimals)")
 
 # 2. "<0.100" cells
 obs("Table S2 cells printed '<0.100' hold five values spread over 0-0.099 in Table S5")
